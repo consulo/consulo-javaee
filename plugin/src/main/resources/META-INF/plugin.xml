@@ -1,0 +1,11 @@
+<consulo-plugin url="https://github.com/consulo/consulo-javaee">
+    <id>consulo.javaee</id>
+    <name>JavaEE/JakartaEE (obsolete)</name>
+    <description>Obsolete plugin - use dedicated Jakarta plugins</description>
+
+    <depends>consulo.jakarta.web</depends>
+    
+    <tags>
+        <tag>tools</tag>
+    </tags>
+</consulo-plugin>
