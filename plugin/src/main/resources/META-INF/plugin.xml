@@ -1,7 +1,7 @@
 <consulo-plugin url="https://github.com/consulo/consulo-javaee">
     <id>consulo.javaee</id>
     <name>JavaEE/JakartaEE (obsolete)</name>
-    <description>Obsolete plugin - use dedicated Jakarta plugins</description>
+    <description>Obsolete plugin - use dedicated Jakarta plugins. Can be removed</description>
 
     <depends>consulo.jakarta.web</depends>
     
